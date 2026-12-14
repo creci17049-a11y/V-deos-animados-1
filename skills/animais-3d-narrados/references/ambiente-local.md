@@ -1,14 +1,20 @@
-# Ambiente local observado
+# Ambiente de produção
 
-Caminhos e versões abaixo foram verificados em 03/11/2026. Confirmar existência antes de reutilizar; não são dependências portáteis da skill.
+O usuário pede os vídeos pelo iPhone e também usa um computador Windows. Não há caminhos fixos registrados: confirme as ferramentas na hora de produzir, sem presumir que algo está instalado.
 
-- Skills instaladas em C:/Users/gabri/.codex/skills: remotion-problem-resolve-video, hyperframes, hyperframes-registry, animation-principles e media-use.
-- Repositório HyperFrames: C:/Users/gabri/Documents/Codex/2026-11-03/ins/outputs/hyperframes . Origem https://github.com/heygen-com/hyperframes.git . Catálogo local consultado continha 448 itens. CLI em C:/Users/gabri/.bun/bin/hyperframes.exe .
-- Dependências Remotion existentes: C:/Users/gabri/Documents/Codex/2026-11-01/ins/outputs/cervo-do-pantanal/projeto/node_modules . Remotion e @remotion/three/cli/renderer 4.0.538, React Three Fiber 9.4.0, Three.js 0.185.0, TypeScript 5.9.3. Verificar package.json de cada módulo, não só declaração no projeto.
-- Produção piranha: C:/Users/gabri/Documents/Codex/2026-10-24/analisa-esse-video-e-destrincha-ele/work/piranha . Render validado em outputs/piranha.mp4 na raiz desse projeto.
-- Node e Python: C:/Users/gabri/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe e .../python/python.exe . npm não estava no PATH, mas módulos locais permitiram execução direta do CLI. Não concluir que precisa reinstalar tudo por npm não estar no PATH.
-- ffmpeg e ffprobe disponíveis no PATH. Faster Whisper e modelo work/models/base-local estavam instalados no projeto original; transcrição funcionou offline.
+## Onde produzir
 
-Junction para dependências pode permitir reaproveitar módulos sem duplicar download, quando permitido. Não empacotar essa junction como dependência portátil: guardar versões no package.json e permitir reinstalação independente. Operações fora das raízes graváveis devem usar o mecanismo de permissões disponível, sem tentar contornar a restrição.
+- **Pedido pelo celular (padrão):** produzir no ambiente em nuvem do Claude, que tem shell Linux. Em 13/12/2026 ele tinha ffmpeg/ffprobe 6.1, Node 22 com npm, Python 3.13 e Bun. Confirme as versões antes de usar. Instale Remotion, Three.js e R3F dentro do projeto, não globalmente. O ambiente tem 2 núcleos e não tem GPU, então use `--concurrency=2` e renderize trechos curtos antes do vídeo completo.
+- **Computador Windows:** use apenas quando o usuário pedir ou quando a conversa estiver ligada ao computador dele. Antes de tudo, verifique `node -v`, `npm -v`, `ffmpeg -version` e `python --version`. Se faltar alguma ferramenta, peça autorização antes de instalar. Não presuma caminhos de usuário.
 
-Consultar catálogo antes de reconstruir um efeito: hyperframes catalog --query "camera" --json . Buscar em inglês. Diferenciar fontes disponíveis de componentes efetivamente importados/adaptados. A pasta desta skill guarda apenas as referências usadas no exemplo, não os 448 elementos.
+## Entrega no iPhone
+
+- Mande o MP4 final como arquivo na conversa, para ser aberto no celular e publicado em Reels, Shorts ou TikTok.
+- Mande também o SRT, o roteiro e o ZIP editável. O ZIP não deve incluir `node_modules`.
+- Antes de mandar, monte a folha de contato em 360px de largura e verifique a legibilidade, porque o vídeo vai ser revisado na tela do celular.
+
+## Bibliotecas de referência
+
+- HyperFrames: https://github.com/heygen-com/hyperframes (Apache-2.0). Se estiver instalado, consulte o catálogo com `hyperframes catalog --query "camera" --json`. Busque em inglês. Esta pasta guarda só as duas referências usadas no exemplo da piranha.
+- Remotion e @remotion/three: o exemplo da piranha usou a versão 4.0.538 com React Three Fiber 9.4 e Three.js 0.185. Use versões compatíveis com essas e registre no `package.json` as versões que realmente usar.
+- Transcrição: use Faster Whisper local, se estiver disponível. Se não estiver, use a copy e os tempos medidos. Nunca alegue alinhamento preciso sem ter verificado.

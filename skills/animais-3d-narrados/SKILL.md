@@ -37,7 +37,7 @@ Leia [direcao-e-roteiro.md](references/direcao-e-roteiro.md) ao escrever cenas e
 - Use Remotion + ThreeCanvas/R3F para animação 3D quando esse é o motor escolhido. HyperFrames pode fornecer efeitos, curvas e componentes ou ser o motor se esse foi o escolhido. Mantenha um só relógio determinístico de render; não rodar animações autônomas em paralelo.
 - Abra cedo uma prévia editável. Continue até o MP4 quando a produção completa estiver autorizada, sem parar apenas em código ou storyboard.
 
-Leia [producao-e-entrega.md](references/producao-e-entrega.md) antes de implementar/renderizar. Para esta máquina, consulte [ambiente-local.md](references/ambiente-local.md); confirme os caminhos antes de usá-los.
+Leia [producao-e-entrega.md](references/producao-e-entrega.md) antes de implementar/renderizar. Para saber onde produzir e como entregar no celular, consulte [ambiente-local.md](references/ambiente-local.md); confirme as ferramentas antes de usá-las.
 
 ## Legendas, som e revisão
 
