@@ -1,6 +1,6 @@
 # Marca
 
-Os dados de contato das unidades (CRECI, WhatsApp e Instagram) ficam somente na versão instalada da skill, não neste repositório público. Se algum campo estiver vazio, pergunte ao usuário antes do render. Não invente telefone, CRECI nem endereço.
+Os dados de contato das unidades (CRECI, WhatsApp e Instagram) e os logos ficam somente na versão instalada da skill, não neste repositório público. Se algum campo estiver vazio, pergunte ao usuário antes do render. Não invente telefone, CRECI nem endereço.
 
 ## Grupo Área
 
@@ -12,7 +12,7 @@ O Grupo Área é uma imobiliária de Santa Catarina focada em Minha Casa Minha V
 | CRECI (jurídico) | _na versão instalada_ | _na versão instalada_ |
 | WhatsApp | _na versão instalada_ | _na versão instalada_ |
 | Instagram | _na versão instalada_ | _na versão instalada_ |
-| Logo (arquivo) | _a enviar_ | _a enviar_ |
+| Logo (arquivo) | _na versão instalada_ | _na versão instalada_ |
 
 ## Identidade visual
 
