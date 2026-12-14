@@ -8,7 +8,7 @@
 ## Escolha da voz
 
 - Busque com `creative_list_voices`, passando `languages: ["pt"]`, sotaque pt-brazilian e um caso de uso de `social_media`, `advertisement` ou `informative_educational`.
-- Se o usuário tiver uma voz padrão registrada em marca.md, use essa. Senão, escolha a que combina com o tom e diga qual foi escolhida. As vozes de referência testadas em 13/12/2026 foram:
+- Voz padrão: a registrada em marca.md (Paulo). Troque somente se o usuário pedir. Outras vozes de referência testadas em 13/12/2026:
   - **Paulo – Narrador Energético de Shorts e Reels** (`o1OFbwdvCgUIEgO4HfqF`): masculina, jovem e energética.
   - **Celina – Viral, Shorts & Storytelling** (`oOGHmureaquK8vYEBdgu`): feminina, jovem e calorosa.
 - Antes de usar um voice_id, confirme pelo `creative_list_voices` que ele continua disponível. Não use um id de memória sem essa confirmação.
