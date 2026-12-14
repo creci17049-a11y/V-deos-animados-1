@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animais 3D narrados"
+  short_description: "Vídeos originais de animais com voz, câmera e efeitos"
+  default_prompt: "Use $animais-3d-narrados para produzir um vídeo original em 3D no formato Você é um animal, usando a copy e o áudio que enviei."
